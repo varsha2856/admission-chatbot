@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "total_chunks": 4,
+    "total_documents": 3,
+    "note": "Processed from official admission documents. Project-created data for AIML-10 CP1.",
+    "chunk_size_words": 500,
+    "chunk_overlap_words": 50
+  },
+  "chunks": [
+    {
+      "chunk_id": "4ef98eb091bf",
+      "document_id": "f333cd87",
+      "document_name": "Home_Assignment_1.pdf",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "A.Y. 2026-27 Odd Semester\nEcology & Environment (23UC0009)\nHome Assignment-1\n1) A city plans to replace a green area with commercial buildings. Explain how this change can\naffect the atmosphere, hydrosphere, lithosphere, and biosphere.\n2) A town is facing increasing demand for water, energy, and land resources. Explain the\nimportance of conserving these natural resources for sustainable development.\n3) A hilly region has experienced large-scale tree cutting for road construction. Explain the\nenvironmental effects of deforestation on the region.\n4) Your college has decided to implement a Green Campus initiative. Describe the role of\nstudents in conserving natural resources on the campus.\n5) Farmers are using high-yield seeds, fertilizers, and irrigation to increase food production.\nExplain the positive and negative environmental impacts of these agricultural practices.\n*****",
+      "source_url": "NOT AVAILABLE",
+      "word_count": 127
+    },
+    {
+      "chunk_id": "797d4ec12b3e",
+      "document_id": "4be12c2d",
+      "document_name": "hostel_facilities.pdf",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "DEPARTMENT OF TECHNICAL EDUCATION, GOVT OF RAJASTHAN\nHostel Accommodation Guidelines\nOfficial Notification\nHostel seats are limited and allotted strictly on a merit and distance basis. First-year students are\ngiven priority for on-campus hostels. The annual mess charges (Rs. 35,000) must be paid in\nadvance. Use of electrical appliances like heaters is strictly prohibited.",
+      "source_url": "NOT AVAILABLE",
+      "word_count": 53
+    },
+    {
+      "chunk_id": "8ab150f4e366",
+      "document_id": "b61674d3",
+      "document_name": "official_circular_2026.pdf",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "DEPARTMENT OF TECHNICAL EDUCATION, GOVT OF RAJASTHAN\nB.Tech Admission Circular 2026-27\n1. Eligibility Criteria for B.Tech Admissions\nCandidates must have passed 10+2 examination with Physics and Mathematics as compulsory\nsubjects along with one of the Chemistry/Biotechnology/Biology/Technical Vocational subject.\nGeneral category candidates must secure at least 45% marks in the above subjects taken together.\nFor reserved category candidates belonging to SC/ST/OBC (Non creamy layer)/MBC (Non creamy\nlayer) of Rajasthan state, the minimum marks required is 40%. Candidates must have a valid JEE\nMain 2026 rank.\n2. Admission Process (REAP 2026)\nAdmissions will be strictly made through Rajasthan Engineering Admission Process (REAP) 2026.\nThe counseling process includes online registration, choice filling, document verification, and seat\nallotment. Candidates must register on the official REAP portal (reap2026.rajasthan.gov.in) before\nthe application deadline. Allotment of seats will be based on the merit list prepared using JEE Main\nscores (primary) and 12th board marks (secondary).\n3. Important Dates & Application Deadline\nCommencement of online application: 15th May 2026\nLast date to fill online application: 30th June 2026\nLast date for choice filling and locking: 5th July 2026\nFirst round of seat allotment: 15th July 2026\nDocument verification and reporting to allotted institutes: 18th July to 25th July 2026.\n4. Fee Structure\nThe application fee for REAP 2026 counseling is Rs. 295 (non-refundable). The tuition fee for\ngovernment engineering colleges is approximately Rs. 60,000 per annum. For private affiliated\ncolleges, the tuition fee ranges from Rs. 75,000 to Rs. 95,000 per annum as decided by the fee\nregulatory committee. A one-time caution money deposit of Rs. 7,500 (refundable) must be paid at\nthe time of admission.\n5. Documents Required at the Time of Reporting",
+      "source_url": "NOT AVAILABLE",
+      "word_count": 276
+    },
+    {
+      "chunk_id": "71e260e0cca3",
+      "document_id": "b61674d3",
+      "document_name": "official_circular_2026.pdf",
+      "page_number": 2,
+      "chunk_index": 1,
+      "text": "DEPARTMENT OF TECHNICAL EDUCATION, GOVT OF RAJASTHAN\nB.Tech Admission Circular 2026-27\n1. Printout of REAP 2026 Seat Allotment Letter.\n2. 10th and 12th original mark sheets and passing certificates.\n3. JEE Main 2026 Scorecard.\n4. Domicile Certificate (if applicable).\n5. Caste/Category Certificate (if claiming reservation).\n6. Income Certificate for TFWS (Tuition Fee Waiver Scheme) candidates.\n7. Migration Certificate and Transfer Certificate (TC).\n6. Reservation Policy\nReservation of seats is as per the policy of the Government of Rajasthan. 16% seats are reserved\nfor SC candidates, 12% for ST candidates, 21% for OBC (NCL), and 5% for MBC (NCL).\nAdditionally, 10% seats are reserved for Economically Weaker Sections (EWS). There is also a\nhorizontal reservation of 5% for Persons with Disabilities (PwD) and 25% for women candidates\nacross all categories.\n7. Contact Information and Support\nFor any queries regarding the admission process, candidates can contact the centralized helpdesk:\nEmail: support.reap2026@rajasthan.gov.in\nHelpline Number: 0141-2706001 (Available 10 AM to 5 PM, Mon-Sat)\nAddress: Department of Technical Education, W-6 Residency Road, Jodhpur, Rajasthan - 342032.",
+      "source_url": "NOT AVAILABLE",
+      "word_count": 171
+    }
+  ]
+}

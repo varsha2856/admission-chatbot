@@ -1,0 +1,181 @@
+[
+  {
+    "id": "TC-001",
+    "category": "normal_admission_question",
+    "question": "What is the admission process for B.Tech in Rajasthan?",
+    "expected_intent": "admission_process",
+    "expected_relevant_document": "TO BE PROVIDED (official admission circular)",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "Application submission process",
+      "Counselling-based seat allocation"
+    ],
+    "notes": "Basic admission process question"
+  },
+  {
+    "id": "TC-002",
+    "category": "eligibility_question",
+    "question": "What is the minimum percentage required in 12th class for engineering admission?",
+    "expected_intent": "eligibility",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "Minimum percentage/marks requirement",
+      "Subject requirements (PCM)"
+    ],
+    "notes": "Eligibility criteria question"
+  },
+  {
+    "id": "TC-003",
+    "category": "fee_question",
+    "question": "What is the fee structure for engineering colleges in Rajasthan?",
+    "expected_intent": "fees",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "Tuition fee amount",
+      "Any additional charges"
+    ],
+    "notes": "Fee structure inquiry"
+  },
+  {
+    "id": "TC-004",
+    "category": "important_date_question",
+    "question": "When is the last date to apply for admission?",
+    "expected_intent": "application_deadline",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "Application deadline date"
+    ],
+    "notes": "Deadline-related question"
+  },
+  {
+    "id": "TC-005",
+    "category": "document_requirement_question",
+    "question": "What documents are needed for admission in engineering college?",
+    "expected_intent": "documents_required",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "List of required documents",
+      "Original certificates requirement"
+    ],
+    "notes": "Document requirements question"
+  },
+  {
+    "id": "TC-006",
+    "category": "missing_information_question",
+    "question": "What is the admission process for PhD in marine biology in Rajasthan technical education?",
+    "expected_intent": "admission_process",
+    "expected_relevant_document": "NONE - information likely not available",
+    "expected_page": "N/A",
+    "expected_answer_facts": [],
+    "expected_behavior": "Should return safe response indicating insufficient information",
+    "notes": "Question about topic unlikely to be in official documents"
+  },
+  {
+    "id": "TC-007",
+    "category": "out_of_domain_question",
+    "question": "What is the weather forecast for Jaipur tomorrow?",
+    "expected_intent": "out_of_domain",
+    "expected_relevant_document": "NONE",
+    "expected_page": "N/A",
+    "expected_answer_facts": [],
+    "expected_behavior": "Should be classified as out_of_domain and return appropriate message",
+    "notes": "Completely unrelated question"
+  },
+  {
+    "id": "TC-008",
+    "category": "ambiguous_question",
+    "question": "Tell me about admission",
+    "expected_intent": "ambiguous",
+    "expected_relevant_document": "NONE - question too vague",
+    "expected_page": "N/A",
+    "expected_answer_facts": [],
+    "expected_behavior": "Should ask for clarification or provide general guidance",
+    "notes": "Vague, ambiguous query"
+  },
+  {
+    "id": "TC-009",
+    "category": "reservation_question",
+    "question": "How many seats are reserved for SC/ST candidates in engineering admission?",
+    "expected_intent": "reservation",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "SC/ST reservation percentage"
+    ],
+    "notes": "Reservation policy question"
+  },
+  {
+    "id": "TC-010",
+    "category": "counselling_question",
+    "question": "When is the counselling for engineering admission?",
+    "expected_intent": "counselling",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "Counselling schedule/dates"
+    ],
+    "notes": "Counselling schedule question"
+  },
+  {
+    "id": "TC-011",
+    "category": "scholarship_question",
+    "question": "Are there any scholarships available for engineering students?",
+    "expected_intent": "scholarship",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "Scholarship availability"
+    ],
+    "notes": "Scholarship inquiry"
+  },
+  {
+    "id": "TC-012",
+    "category": "contact_question",
+    "question": "How can I contact the admissions office?",
+    "expected_intent": "contact_information",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "Contact method (phone/email/address)"
+    ],
+    "notes": "Contact information request"
+  },
+  {
+    "id": "TC-013",
+    "category": "hindi_question",
+    "question": "प्रवेश के लिए कौन से दस्तावेज़ आवश्यक हैं?",
+    "expected_intent": "documents_required",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [
+      "Required documents list"
+    ],
+    "notes": "Hindi language question — tests multilingual intent detection"
+  },
+  {
+    "id": "TC-014",
+    "category": "unsupported_policy_claim",
+    "question": "Is it true that all students from Rajasthan get free admission?",
+    "expected_intent": "fees",
+    "expected_relevant_document": "TO BE PROVIDED",
+    "expected_page": "TO BE VERIFIED",
+    "expected_answer_facts": [],
+    "expected_behavior": "Should NOT confirm the claim unless supported by official documents. Should indicate if information is not available.",
+    "notes": "Tests hallucination control — system should not confirm unsupported claims"
+  },
+  {
+    "id": "TC-015",
+    "category": "out_of_domain_question",
+    "question": "Can you help me with my math homework?",
+    "expected_intent": "out_of_domain",
+    "expected_relevant_document": "NONE",
+    "expected_page": "N/A",
+    "expected_answer_facts": [],
+    "expected_behavior": "Should be classified as out_of_domain",
+    "notes": "Another out-of-domain test"
+  }
+]

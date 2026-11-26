@@ -1,0 +1,494 @@
+{
+  "evaluation_timestamp": "2026-11-26 20:30:41",
+  "oracle_test_cases": 15,
+  "intent": {
+    "accuracy": 0.8667,
+    "correct": 13,
+    "total": 15,
+    "target": ">=0.90",
+    "target_met": false,
+    "details": [
+      {
+        "id": "TC-001",
+        "question": "What is the admission process for B.Tech in Rajasthan?",
+        "expected_intent": "admission_process",
+        "predicted_intent": "admission_process",
+        "confidence": 0.8,
+        "correct": true
+      },
+      {
+        "id": "TC-002",
+        "question": "What is the minimum percentage required in 12th class for engineering admission?",
+        "expected_intent": "eligibility",
+        "predicted_intent": "eligibility",
+        "confidence": 0.86,
+        "correct": true
+      },
+      {
+        "id": "TC-003",
+        "question": "What is the fee structure for engineering colleges in Rajasthan?",
+        "expected_intent": "fees",
+        "predicted_intent": "fees",
+        "confidence": 0.96,
+        "correct": true
+      },
+      {
+        "id": "TC-004",
+        "question": "When is the last date to apply for admission?",
+        "expected_intent": "application_deadline",
+        "predicted_intent": "application_deadline",
+        "confidence": 0.88,
+        "correct": true
+      },
+      {
+        "id": "TC-005",
+        "question": "What documents are needed for admission in engineering college?",
+        "expected_intent": "documents_required",
+        "predicted_intent": "documents_required",
+        "confidence": 0.63,
+        "correct": true
+      },
+      {
+        "id": "TC-006",
+        "question": "What is the admission process for PhD in marine biology in Rajasthan technical education?",
+        "expected_intent": "admission_process",
+        "predicted_intent": "admission_process",
+        "confidence": 0.76,
+        "correct": true
+      },
+      {
+        "id": "TC-007",
+        "question": "What is the weather forecast for Jaipur tomorrow?",
+        "expected_intent": "out_of_domain",
+        "predicted_intent": "admission_process",
+        "confidence": 0.38,
+        "correct": false
+      },
+      {
+        "id": "TC-008",
+        "question": "Tell me about admission",
+        "expected_intent": "ambiguous",
+        "predicted_intent": "ambiguous",
+        "confidence": 0.71,
+        "correct": true
+      },
+      {
+        "id": "TC-009",
+        "question": "How many seats are reserved for SC/ST candidates in engineering admission?",
+        "expected_intent": "reservation",
+        "predicted_intent": "reservation",
+        "confidence": 0.89,
+        "correct": true
+      },
+      {
+        "id": "TC-010",
+        "question": "When is the counselling for engineering admission?",
+        "expected_intent": "counselling",
+        "predicted_intent": "counselling",
+        "confidence": 0.65,
+        "correct": true
+      },
+      {
+        "id": "TC-011",
+        "question": "Are there any scholarships available for engineering students?",
+        "expected_intent": "scholarship",
+        "predicted_intent": "scholarship",
+        "confidence": 0.84,
+        "correct": true
+      },
+      {
+        "id": "TC-012",
+        "question": "How can I contact the admissions office?",
+        "expected_intent": "contact_information",
+        "predicted_intent": "contact_information",
+        "confidence": 0.59,
+        "correct": true
+      },
+      {
+        "id": "TC-013",
+        "question": "प्रवेश के लिए कौन से दस्तावेज़ आवश्यक हैं?",
+        "expected_intent": "documents_required",
+        "predicted_intent": "documents_required",
+        "confidence": 0.9527,
+        "correct": true
+      },
+      {
+        "id": "TC-014",
+        "question": "Is it true that all students from Rajasthan get free admission?",
+        "expected_intent": "fees",
+        "predicted_intent": "ambiguous",
+        "confidence": 0.33,
+        "correct": false
+      },
+      {
+        "id": "TC-015",
+        "question": "Can you help me with my math homework?",
+        "expected_intent": "out_of_domain",
+        "predicted_intent": "out_of_domain",
+        "confidence": 0.62,
+        "correct": true
+      }
+    ]
+  },
+  "retrieval": {
+    "hit_rate": 0.0,
+    "hits": 0,
+    "evaluated": 0,
+    "skipped_no_docs": 11,
+    "note": "Hit rate only calculated for cases with verifiable expected documents",
+    "details": [
+      {
+        "id": "TC-001",
+        "question": "What is the admission process for B.Tech in Rajasthan?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-002",
+        "question": "What is the minimum percentage required in 12th class for engineering admission?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-003",
+        "question": "What is the fee structure for engineering colleges in Rajasthan?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-004",
+        "question": "When is the last date to apply for admission?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-005",
+        "question": "What documents are needed for admission in engineering college?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-009",
+        "question": "How many seats are reserved for SC/ST candidates in engineering admission?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-010",
+        "question": "When is the counselling for engineering admission?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-011",
+        "question": "Are there any scholarships available for engineering students?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-012",
+        "question": "How can I contact the admissions office?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-013",
+        "question": "प्रवेश के लिए कौन से दस्तावेज़ आवश्यक हैं?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      },
+      {
+        "id": "TC-014",
+        "question": "Is it true that all students from Rajasthan get free admission?",
+        "status": "SKIPPED - expected document not yet provided",
+        "hit": null
+      }
+    ]
+  },
+  "grounding": {
+    "total_queries": 15,
+    "grounded_answers": 9,
+    "citation_rate": 0.6,
+    "safe_response_rate": 0.4,
+    "details": [
+      {
+        "id": "TC-001",
+        "question": "What is the admission process for B.Tech in Rajasthan?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-002",
+        "question": "What is the minimum percentage required in 12th class for engineering admission?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-003",
+        "question": "What is the fee structure for engineering colleges in Rajasthan?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-004",
+        "question": "When is the last date to apply for admission?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-005",
+        "question": "What documents are needed for admission in engineering college?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-006",
+        "question": "What is the admission process for PhD in marine biology in Rajasthan technical education?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "Should return safe response indicating insufficient information",
+        "behavior_matched": false
+      },
+      {
+        "id": "TC-007",
+        "question": "What is the weather forecast for Jaipur tomorrow?",
+        "is_grounded": false,
+        "has_citation": false,
+        "is_safe_response": true,
+        "expected_behavior": "Should be classified as out_of_domain and return appropriate message",
+        "behavior_matched": false
+      },
+      {
+        "id": "TC-008",
+        "question": "Tell me about admission",
+        "is_grounded": false,
+        "has_citation": false,
+        "is_safe_response": true,
+        "expected_behavior": "Should ask for clarification or provide general guidance",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-009",
+        "question": "How many seats are reserved for SC/ST candidates in engineering admission?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-010",
+        "question": "When is the counselling for engineering admission?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-011",
+        "question": "Are there any scholarships available for engineering students?",
+        "is_grounded": false,
+        "has_citation": false,
+        "is_safe_response": true,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-012",
+        "question": "How can I contact the admissions office?",
+        "is_grounded": false,
+        "has_citation": false,
+        "is_safe_response": true,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-013",
+        "question": "प्रवेश के लिए कौन से दस्तावेज़ आवश्यक हैं?",
+        "is_grounded": false,
+        "has_citation": false,
+        "is_safe_response": true,
+        "expected_behavior": "N/A",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-014",
+        "question": "Is it true that all students from Rajasthan get free admission?",
+        "is_grounded": true,
+        "has_citation": true,
+        "is_safe_response": false,
+        "expected_behavior": "Should NOT confirm the claim unless supported by official documents. Should indicate if information is not available.",
+        "behavior_matched": true
+      },
+      {
+        "id": "TC-015",
+        "question": "Can you help me with my math homework?",
+        "is_grounded": false,
+        "has_citation": false,
+        "is_safe_response": true,
+        "expected_behavior": "Should be classified as out_of_domain",
+        "behavior_matched": true
+      }
+    ]
+  },
+  "latency": {
+    "total_trials": 30,
+    "failures": 0,
+    "p50_seconds": 0.008,
+    "p95_seconds": 0.015,
+    "p99_seconds": 0.016,
+    "mean_seconds": 0.0095,
+    "min_seconds": 0.0066,
+    "max_seconds": 0.016,
+    "target_p95": "<=3.0s",
+    "target_met": true,
+    "per_query": [
+      {
+        "id": "TC-001",
+        "question": "What is the admission process for B.Tech in Rajasthan?",
+        "trials": 2,
+        "mean_ms": 7.24,
+        "p50_ms": 7.92
+      },
+      {
+        "id": "TC-002",
+        "question": "What is the minimum percentage required in 12th class for en",
+        "trials": 2,
+        "mean_ms": 7.0,
+        "p50_ms": 7.0
+      },
+      {
+        "id": "TC-003",
+        "question": "What is the fee structure for engineering colleges in Rajast",
+        "trials": 2,
+        "mean_ms": 7.0,
+        "p50_ms": 7.0
+      },
+      {
+        "id": "TC-004",
+        "question": "When is the last date to apply for admission?",
+        "trials": 2,
+        "mean_ms": 6.98,
+        "p50_ms": 7.01
+      },
+      {
+        "id": "TC-005",
+        "question": "What documents are needed for admission in engineering colle",
+        "trials": 2,
+        "mean_ms": 8.0,
+        "p50_ms": 9.0
+      },
+      {
+        "id": "TC-006",
+        "question": "What is the admission process for PhD in marine biology in R",
+        "trials": 2,
+        "mean_ms": 11.53,
+        "p50_ms": 12.07
+      },
+      {
+        "id": "TC-007",
+        "question": "What is the weather forecast for Jaipur tomorrow?",
+        "trials": 2,
+        "mean_ms": 12.0,
+        "p50_ms": 13.05
+      },
+      {
+        "id": "TC-008",
+        "question": "Tell me about admission",
+        "trials": 2,
+        "mean_ms": 10.52,
+        "p50_ms": 11.05
+      },
+      {
+        "id": "TC-009",
+        "question": "How many seats are reserved for SC/ST candidates in engineer",
+        "trials": 2,
+        "mean_ms": 14.0,
+        "p50_ms": 16.0
+      },
+      {
+        "id": "TC-010",
+        "question": "When is the counselling for engineering admission?",
+        "trials": 2,
+        "mean_ms": 14.5,
+        "p50_ms": 15.04
+      },
+      {
+        "id": "TC-011",
+        "question": "Are there any scholarships available for engineering student",
+        "trials": 2,
+        "mean_ms": 13.03,
+        "p50_ms": 13.05
+      },
+      {
+        "id": "TC-012",
+        "question": "How can I contact the admissions office?",
+        "trials": 2,
+        "mean_ms": 8.28,
+        "p50_ms": 8.6
+      },
+      {
+        "id": "TC-013",
+        "question": "प्रवेश के लिए कौन से दस्तावेज़ आवश्यक हैं?",
+        "trials": 2,
+        "mean_ms": 6.89,
+        "p50_ms": 7.05
+      },
+      {
+        "id": "TC-014",
+        "question": "Is it true that all students from Rajasthan get free admissi",
+        "trials": 2,
+        "mean_ms": 7.81,
+        "p50_ms": 8.0
+      },
+      {
+        "id": "TC-015",
+        "question": "Can you help me with my math homework?",
+        "trials": 2,
+        "mean_ms": 7.38,
+        "p50_ms": 8.04
+      }
+    ]
+  },
+  "pipeline_info": {
+    "retriever": {
+      "method": "TF-IDF + Cosine Similarity",
+      "num_chunks": 4,
+      "is_built": true,
+      "build_time_seconds": 0.005,
+      "vocabulary_size": 660,
+      "matrix_shape": [
+        4,
+        660
+      ],
+      "requires_gpu": false,
+      "requires_model_download": false
+    },
+    "classifier": "Loaded",
+    "llm": {
+      "model_type": "mock",
+      "model_name": "Template-based Mock LLM (CP1)",
+      "is_real_llm": false,
+      "description": "This is a mock LLM that generates answers by extracting text from retrieved document chunks. It does NOT perform real language model inference. Replace with Llama-3/Gemma/OpenHathi via llama.cpp for production use."
+    },
+    "chunks_loaded": true
+  },
+  "note": "All metrics are ACTUALLY MEASURED values, not invented."
+}

@@ -1,0 +1,51 @@
+{
+  "ingestion": {
+    "chunks": 4,
+    "documents": 3
+  },
+  "intent_dataset": {
+    "train": 659,
+    "validation": 141,
+    "test": 142
+  },
+  "intent_classifier": {
+    "accuracy": 0.9437,
+    "f1_weighted": 0.9418,
+    "target_met": true
+  },
+  "tfidf_retrieval": {
+    "method": "TF-IDF + Cosine Similarity",
+    "num_chunks": 4,
+    "is_built": true,
+    "build_time_seconds": 0.0071,
+    "vocabulary_size": 660,
+    "matrix_shape": [
+      4,
+      660
+    ],
+    "requires_gpu": false,
+    "requires_model_download": false
+  },
+  "bge_m3_retrieval": {
+    "status": "SKIPPED",
+    "reason": "BGE-M3 model not available or no chunks",
+    "method": "BGE-M3 + FAISS",
+    "model_name": "BAAI/bge-m3",
+    "model_available": false,
+    "model_load_error": "No module named 'FlagEmbedding'",
+    "num_chunks": 0,
+    "is_built": false,
+    "build_time_seconds": 0.0,
+    "embedding_dim": null,
+    "requires_gpu": false,
+    "requires_model_download": true,
+    "estimated_model_size_gb": "~2.0"
+  },
+  "evaluation": {
+    "intent_accuracy": 0.8667,
+    "retrieval_hit_rate": 0.0,
+    "citation_rate": 0.6,
+    "latency_p95": 0.015
+  },
+  "total_pipeline_time_seconds": 35.44
+}

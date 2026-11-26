@@ -1,0 +1,26 @@
+# Core dependencies
+pdfplumber==0.11.10
+scikit-learn==1.5.2
+numpy==1.26.4
+pandas==2.2.3
+joblib==1.4.2
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# FAISS (CPU version)
+faiss-cpu==1.9.0.post1
+
+# BGE-M3 embeddings
+FlagEmbedding==1.2.11
+torch==2.4.1
+transformers==4.45.2
+sentence-transformers==3.1.1
+
+# Streamlit UI
+streamlit==1.38.0
+
+# Testing
+pytest==8.3.3
+
+# PDF processing (already installed)
+# pdfplumber is listed above

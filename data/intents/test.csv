@@ -1,0 +1,143 @@
+text,intent,language
+Tell me about the reservation policy,reservation,en
+What can we proceed?,ambiguous,en
+What is the link to see my results?,admission_status,en
+Show me the fee structure,fees,en
+मुझे बताएं!,ambiguous,hi
+Where can I fill the form online,admission_process,en
+I want to know hostel fee per semester,fees,en
+Which papers should I bring,documents_required,en
+Where can I claim financial aid?,scholarship,en
+What is the last date for admission,application_deadline,en
+आरक्षण नीति क्या है?,reservation,hi
+Are there any scholarships available?,scholarship,en
+हॉस्टल फीस क्या है?,fees,hi
+एडमिशन फॉर्म कहाँ जमा करें?,admission_process,hi
+इम्पॉर्टेन्ट डेट्स बताएं?,important_dates,hi
+What is the date for the counselling?,counselling,en
+Do you have a fee refund policy for students?,fees,en
+Am I qualified for B.Tech,eligibility,en
+How do I register offline,admission_process,en
+Is it possible to register late with a late fee?,application_deadline,en
+What is the admission process for B.Tech,admission_process,en
+How should I do now?,ambiguous,en
+I want to know hostel fee for B.Tech,fees,en
+Tell me the qualifications for admission,eligibility,en
+How can I call the helpline for queries?,contact_information,en
+Where do I contact the admissions office for queries?,contact_information,en
+Explain the procedure,admission_process,en
+Show me the important dates,important_dates,en
+Do you have fee concession available?,fees,en
+Explain how the choice filling happen online?,counselling,en
+Tell me the schedule for admission,important_dates,en
+What are merit-based scholarships for B.Tech?,scholarship,en
+Explain the steps,admission_process,en
+When does the application deadline for B.Tech?,application_deadline,en
+Do I need original documents?,documents_required,en
+What is hostel fee for admission,fees,en
+I want about admission please.,ambiguous,en
+I haven't received my allotment letter?,admission_status,en
+आरक्षण कोटा कैसे काम करता है?,reservation,hi
+Is there a fee refund policy for students?,fees,en
+Write my math homework now,out_of_domain,en
+On what basis are seats allocated?,seat_allocation,en
+Can you explain the qualifications,eligibility,en
+Are there merit-based scholarships for B.Tech?,scholarship,en
+Show me the academic calendar for the semester,important_dates,en
+हमें जानकारी चाहिए!,ambiguous,hi
+Where can I register online,admission_process,en
+महत्वपूर्ण डेट्स बताएं?,important_dates,hi
+Is there fee concession,fees,en
+What is the due date to apply,application_deadline,en
+What is the deadline to apply,application_deadline,en
+How much is the fee for hostel,fees,en
+When does the last date for B.Tech?,application_deadline,en
+Where can I apply for scholarship online?,scholarship,en
+Which certificates are required for verification,documents_required,en
+हमें बताएं कृप्या।,ambiguous,hi
+Who is the best actor in the world?,out_of_domain,en
+What are the requirements to apply,eligibility,en
+Tell me details please.,ambiguous,en
+Can you explain the requirements for B.Tech,eligibility,en
+Describe the application process for B.Tech,admission_process,en
+Tell me the helpline number for the college,contact_information,en
+Show me hostel fee,fees,en
+Are there financial aid options for B.Tech?,scholarship,en
+What is the minimum percentage needed,eligibility,en
+What's the cutoff marks for JEE,eligibility,en
+When do classes begin for first year?,important_dates,en
+What is the fees for B.Tech,fees,en
+सीट अलॉटमेंट कैसे होगी?,counselling,hi
+एडमिशन की लास्ट डेट क्या है?,application_deadline,hi
+How to get a scholarship online?,scholarship,en
+कैसे मिलेगी छात्रवृत्ति उपलब्ध है?,scholarship,hi
+Write a joke now,out_of_domain,en
+प्रवेश फॉर्म कहाँ जमा करें?,admission_process,hi
+When is the seat allotment?,counselling,en
+What is the minimum score needed,eligibility,en
+Can I apply now?,application_deadline,en
+Tell me the fee structure for B.Tech,fees,en
+Explain the seat reservation for OBC,reservation,en
+Is it compulsory to have a migration certificate for admission?,documents_required,en
+What is the link to track my application?,admission_status,en
+Are students eligible to apply,eligibility,en
+What is the best recipe for biryani?,out_of_domain,en
+What is the steps,admission_process,en
+Tell me the cutoff for seats?,seat_allocation,en
+How can we apply for admission,admission_process,en
+What is the stock price of Reliance?,out_of_domain,en
+Tell me the due date to apply,application_deadline,en
+What's the cutoff marks for 12th class,eligibility,en
+Tell me the due date for registration,application_deadline,en
+Who is qualified for B.Tech,eligibility,en
+How can we proceed now?,ambiguous,en
+How do I apply for admission online,admission_process,en
+मेरे एप्लीकेशन की स्टेटस क्या है?,admission_status,hi
+What is the fees for admission,fees,en
+What is the fees,fees,en
+What can we proceed now?,ambiguous,en
+What is the procedure to get in,admission_process,en
+I want details please.,ambiguous,en
+Tell me the schedule for exams,important_dates,en
+I want to know the total cost,fees,en
+कल स्टॉक मार्केट का क्या हाल है?,out_of_domain,hi
+How can I track my application online?,admission_status,en
+Am I eligible for B.Tech,eligibility,en
+What is the best recipe for biryani please.,out_of_domain,en
+What is the stock price of Reliance please.,out_of_domain,en
+Explain the application process to get in,admission_process,en
+Tell me the seat allocation process available?,seat_allocation,en
+What papers are required,documents_required,en
+Do you have fee concession,fees,en
+Which papers do I need for verification,documents_required,en
+मुझे मदद चाहिए!,ambiguous,hi
+Show me the schedule,important_dates,en
+कैसे मिलेगी स्कॉलरशिप उपलब्ध है?,scholarship,hi
+What date do classes begin?,important_dates,en
+What amount do I have to pay for hostel,fees,en
+काउंसलिंग की प्रक्रिया क्या है?,counselling,hi
+What are the qualifications to apply,eligibility,en
+What is the cutoff for seats available?,seat_allocation,en
+Tell me about the quota system for EWS,reservation,en
+Tell me hostel fee per year,fees,en
+What amount is the fee for admission,fees,en
+प्रवेश के लिए पात्रता मानदंड चाहिए?,eligibility,hi
+I need to know the requirements,eligibility,en
+Am I eligible,eligibility,en
+Do I need a migration certificate?,documents_required,en
+How are the merit lists prepared?,seat_allocation,en
+I need to know the qualifications,eligibility,en
+Tell me about the seat reservation for SC/ST,reservation,en
+Tell me about admission?,ambiguous,en
+When will I get my admission confirmation from the college?,admission_status,en
+What are the schedule for admission,important_dates,en
+Can you explain the eligibility criteria to apply,eligibility,en
+मेरे एप्लीकेशन की स्थिति कैसे जांचें?,admission_status,hi
+Is there fee concession for students?,fees,en
+Tell me hostel fee for B.Tech,fees,en
+I want to know the tuition fee per semester,fees,en
+How can we submit the application,admission_process,en
+मेरे प्रवेश की स्टेटस कैसे जांचें?,admission_status,hi
+प्रवेश के लिए कितने प्रतिशत अंक क्या हैं?,eligibility,hi
+Tell me the total cost,fees,en
+Do you provide any scholarships for B.Tech?,scholarship,en
